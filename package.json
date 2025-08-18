@@ -52,7 +52,7 @@
   },
   "homepage": "https://github.com/Mocksi/bilan#readme",
   "devDependencies": {
-    "@types/node": "^24.2.0",
+    "@types/node": "^24.3.0",
     "tsx": "^4.20.3",
     "typescript": "^5.9.2",
     "vitest": "^3.2.4"
