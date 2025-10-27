@@ -23,7 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "better-sqlite3": "^12.2.0",
-    "commander": "^12.1.0"
+    "commander": "^14.0.2"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
